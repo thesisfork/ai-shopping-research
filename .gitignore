@@ -1,0 +1,9 @@
+.DS_Store
+
+# web build artifacts
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo
+
+# generated from ../竞品调研 by web/scripts/sync-content.mjs
+web/src/content/
